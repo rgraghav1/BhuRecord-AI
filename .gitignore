@@ -1,0 +1,16 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+data/
+downloads/
+*.sqlite
+*.sqlite3
+*.db
+playwright/.auth/
+browser-data/
+.DS_Store
